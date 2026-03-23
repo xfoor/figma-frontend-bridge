@@ -1,0 +1,4 @@
+interface:
+  display_name: "Figma Frontend Bridge"
+  short_description: "Local Figma-to-frontend translation and verification"
+  default_prompt: "Use $figma-frontend-bridge with $figma-implement-design to turn this Figma design into repo-safe frontend code and verify it in the browser."
